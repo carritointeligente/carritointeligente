@@ -1,0 +1,4 @@
+name,brand,format,category,store,price,normal_price,unit_price,product_url
+Coca-Cola Zero,Coca-Cola,1.5L,Bebidas,Lider,1790,1990,$1193/L,https://ejemplo.cl/coca-lider
+Coca-Cola Zero,Coca-Cola,1.5L,Bebidas,Jumbo,1890,2190,$1260/L,https://ejemplo.cl/coca-jumbo
+Arroz Grado 2,Tucapel,1kg,Abarrotes,Santa Isabel,1490,1690,$1490/kg,https://ejemplo.cl/arroz-santaisabel
